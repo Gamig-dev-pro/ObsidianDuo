@@ -1,105 +1,180 @@
-# Obsidian Duo — curseurs Windows
+# Obsidian Duo
 
-Pack de curseurs noirs pour **Windows 10 / 11** : la flèche classique redessinée (pointe fine, bords arrondis), remplissage `#0B0B0F`, contour d'accent de 1,5 px et fine ombre portée. 17 curseurs, 4 couleurs, 3 modes d'installation.
+<div align="center">
 
-**Rouge + tout animé par défaut.**
+<img src="assets/01-banniere.png" width="100%" alt="Obsidian Duo Banner">
 
-- **17 curseurs** : les 15 rôles classiques + *Location Select* (Pin) et *Person Select* (Person) de Windows 10/11.
-- **Multi-tailles** pour les versions fixes : 32 / 48 / 64 / 96 / 128 px (mise à l'échelle Windows de 100 % à 300 %).
-- **Installation sans droits administrateur**, avec sauvegarde de ton schéma actuel et désinstallation propre.
+**A modern animated cursor pack for Windows 10 & 11.**
 
-## Les 3 modes
+Custom-designed black cursors with refined outlines, smooth animations and four color variants.
 
-| Mode | Contenu | Pour qui |
-|---|---|---|
-| **Complet** *(défaut)* | Les 17 curseurs sont animés | Le rendu complet du pack |
-| **Sobre** | Tout est fixe, sauf **Wait** et **AppStarting** (les curseurs de chargement) qui restent animés | Un bureau calme, avec un retour visuel quand Windows travaille |
-| **Eco** | Les 17 curseurs sont fixes | Le plus léger et le plus compatible |
+[Features](#features) · [Preview](#preview) · [Installation](#installation) · [Customization](#customization)
 
-Couleurs : **rouge** *(défaut)*, **cyan**, **violet**, **blanc**. Chaque couleur existe dans les trois modes.
+</div>
 
-Aperçu interactif (couleurs, modes, fonds clair / sombre / chargé) : [`docs/preview.html`](docs/preview.html) — à ouvrir dans un navigateur, ou en ligne avec GitHub Pages (*Settings → Pages → Branch `main`, dossier `/docs`*).
+---
+
+## Preview
+
+### Available variants
+
+<div align="center">
+
+| Rouge | Cyan |
+|:---:|:---:|
+| <img src="assets/02-pack-rouge.png" width="100%" alt="Red variant"> | <img src="assets/03-pack-cyan.png" width="100%" alt="Cyan variant"> |
+| **Red** | **Cyan** |
+
+| Violet | Blanc |
+|:---:|:---:|
+| <img src="assets/04-pack-violet.png" width="100%" alt="Purple variant"> | <img src="assets/05-pack-blanc.png" width="100%" alt="White variant"> |
+| **Purple** | **White** |
+
+</div>
+
+### Desktop preview
+
+<img src="assets/06-apercu-fonds.png" width="100%" alt="Obsidian Duo desktop preview">
+
+Explore the interactive preview: [`docs/preview.html`](docs/preview.html).
+
+---
+
+## Features
+
+- **17 cursor roles** — 15 classic Windows roles plus Location Select and Person Select.
+- **4 color variants** — Red, Cyan, Purple and White.
+- **3 installation modes** — Complete, Subtle and Eco.
+- **Animated cursors** — Smooth animations for a more dynamic desktop.
+- **Multiple resolutions** — Static cursors available in 32, 48, 64, 96 and 128 px.
+- **No administrator rights required** — PowerShell installation works within your user account.
+- **Automatic backup** — Your previous cursor scheme is saved before installation.
+- **Easy restoration** — Uninstall and restore your previous configuration.
 
 ## Installation
 
-Télécharge la dernière version dans l'onglet **Releases** (ou clone le dépôt), puis choisis **une** des méthodes.
+Download the latest version from [Releases](../../releases).
 
-### 1. Double-clic (le plus simple)
+Choose one of the following installation methods.
 
-Lance **`install.bat`** : il te demande le mode puis la couleur, et applique le schéma immédiatement.
+### 1. Quick installation
 
-### 2. PowerShell (sans droits admin, application immédiate)
+Double-click `install.bat` and follow the instructions to select your preferred color and mode.
+
+### 2. PowerShell installation
+
+No administrator privileges required.
 
 ```powershell
-cd chemin\vers\ObsidianDuo
-
-# Défaut : rouge, complet (tout animé)
+# Default: Red + Complete
 powershell -ExecutionPolicy Bypass -File .\install.ps1
 
-# Autres modes et couleurs
+# Subtle mode
 powershell -ExecutionPolicy Bypass -File .\install.ps1 -Mode sobre
+
+# Eco mode
 powershell -ExecutionPolicy Bypass -File .\install.ps1 -Mode eco
+
+# Custom color and mode
 powershell -ExecutionPolicy Bypass -File .\install.ps1 -Couleur violet -Mode sobre
 ```
 
-`-Couleur` : `rouge` (défaut), `cyan`, `violet`, `blanc`, ou le nom d'une variante personnalisée.
-`-Mode` : `complet` (défaut), `sobre`, `eco`. (`-SansAnimation` fonctionne toujours : c'est un alias de `-Mode eco`.)
+**Available colors:** `rouge`, `cyan`, `violet`, `blanc`
 
-Le script copie les fichiers dans `%LOCALAPPDATA%\ObsidianDuo\<couleur>-<mode>`, **sauvegarde ton schéma actuel** (`backup.json`), écrit les 17 valeurs de `HKCU\Control Panel\Cursors`, ajoute le schéma à la liste, rafraîchit les curseurs sans redémarrer, puis **vérifie que Windows charge bien chaque fichier** (`[OK]` / `[X]` par curseur).
+**Available modes:** `complet`, `sobre`, `eco`
 
-### 3. Clic droit sur un `.inf` (installation système, demande l'admin)
+### 3. INF installation
 
-Dans `cursors/<couleur>/` :
+You can also install a cursor scheme directly through Windows:
 
-| Mode | Fichier à installer (clic droit → **Installer**) | Nom du modèle dans Windows |
-|---|---|---|
-| Complet | `install.inf` | Obsidian Duo Rouge |
-| Sobre | `install-sobre.inf` | Obsidian Duo Rouge (Sobre) |
-| Eco | `install-eco.inf` | Obsidian Duo Rouge (Eco) |
+1. Open `cursors/<color>/`.
+2. Right-click the desired `.inf` file.
+3. Select **Install**.
+4. Open Windows Mouse Settings.
+5. Select the Obsidian Duo scheme and click Apply.
 
-Puis *Paramètres de la souris → Paramètres supplémentaires de la souris → onglet **Pointeurs*** → menu **Modèle** → choisis le schéma → **Appliquer**.
+This method requires administrator privileges.
 
-## Changer de couleur ou de mode
+---
 
-Relance simplement l'installation avec une autre couleur / un autre mode : ta sauvegarde d'origine est conservée. Tous les schémas installés restent aussi disponibles dans l'onglet *Pointeurs*.
+## Installation modes
 
-## Désinstaller
+| Mode | Description |
+|---|---|
+| **Complete** | All 17 cursors animated |
+| **Subtle** | Only loading cursors remain animated |
+| **Eco** | All 17 cursors static |
+
+## Customization
+
+Want your own color?
+
+The project includes a Python generator.
+
+```bash
+pip install -r requirements.txt
+
+# Generate the default variants
+python generate.py
+
+# Create a custom orange variant
+python generate.py --accent "#FF8800" --name orange
+
+# Change outline thickness
+python generate.py --stroke 2.0
+
+# Verify generated files
+python generate.py --verify
+```
+
+Requirements: Python, Pillow and NumPy.
+
+---
+
+## Uninstallation
+
+Run:
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\uninstall.ps1
 ```
 
-Restaure ta sauvegarde (ou le schéma Windows par défaut s'il n'y en a pas), retire les schémas « Obsidian Duo … » de la liste et supprime les fichiers. Si tu as utilisé un `.inf`, les copies dans `C:\Windows\Cursors\ObsidianDuo-*` se suppriment depuis un PowerShell administrateur (le script s'en charge s'il est lancé ainsi).
+Your previous cursor scheme will be restored from the automatic backup.
 
-## Contenu du dépôt
+---
 
+## Project structure
+
+```text
+ObsidianDuo/
+├── assets/
+│   └── screenshots/
+├── cursors/
+│   ├── rouge/
+│   ├── cyan/
+│   ├── violet/
+│   └── blanc/
+├── docs/
+│   └── preview.html
+├── install.bat
+├── install.ps1
+├── uninstall.ps1
+├── generate.py
+├── requirements.txt
+├── LICENSE
+└── README.md
 ```
-cursors/
-  rouge/  cyan/  violet/  blanc/     17 .ani + 17 *_static.cur + 3 .inf (complet, sobre, eco)
-install.bat                          installation guidée (double-clic)
-install.ps1  uninstall.ps1           installation / retrait sans droits administrateur
-generate.py                          le générateur complet (rend les .cur, .ani, .inf et l'aperçu)
-docs/preview.html                    aperçu interactif
-```
 
-## Régénérer / créer ta propre couleur
+---
 
-```bash
-pip install -r requirements.txt            # pillow + numpy
-python generate.py                         # les 4 variantes + docs/preview.html
-python generate.py --accent "#FF8800" --name orange    # nouvelle variante -> cursors/orange/
-python generate.py --stroke 2.0            # contour plus épais
-python generate.py --verify                # relit et contrôle tous les fichiers
-```
+## License
 
-Ensuite : `.\install.ps1 -Couleur orange -Mode sobre`. Les réglages (couleurs, épaisseur du trait, durées d'animation, tailles) sont les constantes en haut de `generate.py`.
+This project is distributed under the [MIT License](LICENSE).
 
-## Remarques techniques
+---
 
-- Les `.cur` et les images des `.ani` sont en 32 bits ARGB (alpha propre) ; les `.ani` sont du RIFF ACON standard.
-- **Animations** : les `.ani` contiennent une seule taille par image (48 px, réglable via `ANI_SIZES`), comme les animations fournies par Windows, car les `.ani` à plusieurs tailles par image ne se chargent pas de façon fiable. Sur un écran très agrandi, Windows agrandit ces images : un peu moins net que les `.cur`.
-- Si une animation ne se charge pas, `install.ps1` l'indique par `[X]` : installe alors le mode **sobre** ou **eco**.
+<div align="center">
 
-## Licence
+**Obsidian Duo** · Designed for a cleaner Windows desktop.
 
-[MIT](LICENSE)
+</div>
