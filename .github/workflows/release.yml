@@ -1,0 +1,23 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Créer le zip
+        run: |
+          mkdir ObsidianDuo
+          cp -r cursors install.bat install.ps1 uninstall.ps1 README.md LICENSE ObsidianDuo/
+          zip -r "ObsidianDuo-${GITHUB_REF_NAME}.zip" ObsidianDuo
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: ObsidianDuo-*.zip
+          generate_release_notes: true

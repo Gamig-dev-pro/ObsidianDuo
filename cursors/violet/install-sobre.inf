@@ -1,0 +1,53 @@
+; Obsidian Duo Violet (Sobre) - schema de pointeurs de souris (clic droit > Installer)
+[Version]
+signature="$CHICAGO$"
+
+[DefaultInstall]
+CopyFiles = Scheme.Cur
+AddReg    = Scheme.Reg
+
+[DestinationDirs]
+Scheme.Cur = 10,"%CUR_DIR%"
+
+[Scheme.Reg]
+HKCU,"Control Panel\Cursors\Schemes","%SCHEME_NAME%",,"%10%\%CUR_DIR%\%pointer%,%10%\%CUR_DIR%\%help%,%10%\%CUR_DIR%\%work%,%10%\%CUR_DIR%\%busy%,%10%\%CUR_DIR%\%cross%,%10%\%CUR_DIR%\%text%,%10%\%CUR_DIR%\%hand%,%10%\%CUR_DIR%\%unavail%,%10%\%CUR_DIR%\%vert%,%10%\%CUR_DIR%\%horz%,%10%\%CUR_DIR%\%dgn1%,%10%\%CUR_DIR%\%dgn2%,%10%\%CUR_DIR%\%move%,%10%\%CUR_DIR%\%alternate%,%10%\%CUR_DIR%\%link%,%10%\%CUR_DIR%\%pin%,%10%\%CUR_DIR%\%person%"
+
+[Scheme.Cur]
+"arrow_static.cur"
+"help_static.cur"
+"appstarting.ani"
+"wait.ani"
+"crosshair_static.cur"
+"ibeam_static.cur"
+"nwpen_static.cur"
+"no_static.cur"
+"sizens_static.cur"
+"sizewe_static.cur"
+"sizenwse_static.cur"
+"sizenesw_static.cur"
+"sizeall_static.cur"
+"uparrow_static.cur"
+"hand_static.cur"
+"pin_static.cur"
+"person_static.cur"
+
+[Strings]
+CUR_DIR     = "Cursors\ObsidianDuo-violet-sobre"
+SCHEME_NAME = "Obsidian Duo Violet (Sobre)"
+pointer     = "arrow_static.cur"
+help        = "help_static.cur"
+work        = "appstarting.ani"
+busy        = "wait.ani"
+cross       = "crosshair_static.cur"
+text        = "ibeam_static.cur"
+hand        = "nwpen_static.cur"
+unavail     = "no_static.cur"
+vert        = "sizens_static.cur"
+horz        = "sizewe_static.cur"
+dgn1        = "sizenwse_static.cur"
+dgn2        = "sizenesw_static.cur"
+move        = "sizeall_static.cur"
+alternate   = "uparrow_static.cur"
+link        = "hand_static.cur"
+pin         = "pin_static.cur"
+person      = "person_static.cur"

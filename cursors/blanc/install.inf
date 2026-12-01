@@ -1,0 +1,53 @@
+; Obsidian Duo Blanc - schema de pointeurs de souris (clic droit > Installer)
+[Version]
+signature="$CHICAGO$"
+
+[DefaultInstall]
+CopyFiles = Scheme.Cur
+AddReg    = Scheme.Reg
+
+[DestinationDirs]
+Scheme.Cur = 10,"%CUR_DIR%"
+
+[Scheme.Reg]
+HKCU,"Control Panel\Cursors\Schemes","%SCHEME_NAME%",,"%10%\%CUR_DIR%\%pointer%,%10%\%CUR_DIR%\%help%,%10%\%CUR_DIR%\%work%,%10%\%CUR_DIR%\%busy%,%10%\%CUR_DIR%\%cross%,%10%\%CUR_DIR%\%text%,%10%\%CUR_DIR%\%hand%,%10%\%CUR_DIR%\%unavail%,%10%\%CUR_DIR%\%vert%,%10%\%CUR_DIR%\%horz%,%10%\%CUR_DIR%\%dgn1%,%10%\%CUR_DIR%\%dgn2%,%10%\%CUR_DIR%\%move%,%10%\%CUR_DIR%\%alternate%,%10%\%CUR_DIR%\%link%,%10%\%CUR_DIR%\%pin%,%10%\%CUR_DIR%\%person%"
+
+[Scheme.Cur]
+"arrow.ani"
+"help.ani"
+"appstarting.ani"
+"wait.ani"
+"crosshair.ani"
+"ibeam.ani"
+"nwpen.ani"
+"no.ani"
+"sizens.ani"
+"sizewe.ani"
+"sizenwse.ani"
+"sizenesw.ani"
+"sizeall.ani"
+"uparrow.ani"
+"hand.ani"
+"pin.ani"
+"person.ani"
+
+[Strings]
+CUR_DIR     = "Cursors\ObsidianDuo-blanc"
+SCHEME_NAME = "Obsidian Duo Blanc"
+pointer     = "arrow.ani"
+help        = "help.ani"
+work        = "appstarting.ani"
+busy        = "wait.ani"
+cross       = "crosshair.ani"
+text        = "ibeam.ani"
+hand        = "nwpen.ani"
+unavail     = "no.ani"
+vert        = "sizens.ani"
+horz        = "sizewe.ani"
+dgn1        = "sizenwse.ani"
+dgn2        = "sizenesw.ani"
+move        = "sizeall.ani"
+alternate   = "uparrow.ani"
+link        = "hand.ani"
+pin         = "pin.ani"
+person      = "person.ani"
